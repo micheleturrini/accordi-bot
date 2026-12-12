@@ -1,0 +1,21 @@
+# Ambienti virtuali e build Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Output generati localmente dall'utente
+output/
+
+# File di sistema / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
